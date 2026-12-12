@@ -15,3 +15,16 @@ Restart-Service sshd
 Get-Service sshd
 Get-NetTCPConnection -LocalPort 22 -State Listen
 ipconfig
+
+
+Get-NetConnectionProfile
+
+Get-NetFirewallRule -Name OpenSSH-Server-In-TCP | Format-List Enabled,Profile,Action
+
+Set-NetFirewallRule -Name OpenSSH-Server-In-TCP -Enabled True -Profile Any -Action Allow -RemoteAddress LocalSubnet
+
+Restart-Service sshd
+
+Get-NetTCPConnection -LocalPort 22 -State Listen
+
+ipconfig
